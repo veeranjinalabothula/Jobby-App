@@ -1,0 +1,60 @@
+.failure-container {
+    min-height: 400px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: #ffffff;
+    text-align: center;
+    padding: 20px;
+}
+
+.failure-image {
+    width: 300px;
+    max-width: 100%;
+    margin-bottom: 20px;
+}
+
+.failure-heading {
+    color: #ffffff;
+    font-size: 30px;
+    font-family: 'Roboto';
+    margin-bottom: 12px;
+}
+
+.failure-description {
+    color: #cbd5e1;
+    font-size: 16px;
+    font-family: 'Roboto';
+    margin-bottom: 20px;
+    max-width: 450px;
+}
+
+.retry-button {
+    background-color: #4f46e5;
+    color: #ffffff;
+    border: none;
+    border-radius: 6px;
+    padding: 10px 20px;
+    cursor: pointer;
+    font-family: 'Roboto';
+    font-size: 14px;
+}
+
+.retry-button:hover {
+    background-color: #4338ca;
+}
+
+@media screen and (max-width: 576px) {
+    .failure-image {
+        width: 220px;
+    }
+
+    .failure-heading {
+        font-size: 24px;
+    }
+
+    .failure-description {
+        font-size: 14px;
+    }
+}
