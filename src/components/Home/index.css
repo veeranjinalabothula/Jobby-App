@@ -1,5 +1,5 @@
 .home-container {
-    min-height: calc(100vh - 80px);
+    min-height: calc(100vh - 76px);
     background-image: url('https://assets.ccbp.in/frontend/react-js/home-lg-bg.png');
     background-size: cover;
     background-position: center;
